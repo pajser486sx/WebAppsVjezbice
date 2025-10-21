@@ -1,0 +1,24 @@
+{
+  "name": "webappsvjezbice",
+  "version": "1.0.0",
+  "description": "Vjezbe iz kolegija WA na FIPU",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pajser486sx/WebAppsVjezbice.git"
+  },
+  "keywords": [],
+  "author": "Paja",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pajser486sx/WebAppsVjezbice/issues"
+  },
+  "homepage": "https://github.com/pajser486sx/WebAppsVjezbice#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
