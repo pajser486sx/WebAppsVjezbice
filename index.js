@@ -6,7 +6,7 @@ const PORT = 3000;
 // korisnik: web browser -> (req) 
 app.get("/", (req, res) => { 
     console.log("pozvan je GET endpoint!")
-    res.send("Pozdrav iz Express.js poslužitelja!!!")
+    res.send("Pozdrav iz Express.js poslužitelja!!!!")
 })
 
 app.listen(PORT, (error) => {
