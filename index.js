@@ -18,6 +18,12 @@ app.listen(PORT, (error) => {
         }
     }
 )
+    // 4 ZLATNE NAREDBE ZA COMMIT KROZ TERMINAL //
+                //git status
+                //git add . //(dodavanje svih datoteka)
+                //git commit -m "PORUKA"
+                //git push
+
 // https://drive.google.com/file/d/1F2-_y10voujNznWe3uOByiFscVcTgtM_/view
 // predkoraci:
 // git clone <repo>
