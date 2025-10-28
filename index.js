@@ -4,9 +4,26 @@ const PORT = 3000;
 // req = HTTP request
 // res = HTTP response
 // korisnik: web browser -> (req) 
+
+let korisnici = [
+    { "id":"1", "ime":"Cheeron", "prezime":"Dribble" },
+    { "id":"2", "ime":"George", "prezime":"Dribble" },
+    { "id":"3", "ime":"Lea", "prezime":"Xale" }
+]
+
 app.get("/", (req, res) => { 
     console.log("pozvan je GET endpoint!")
-    res.send("Pozdrav iz Express.js poslužitelja!!!!")
+        res.sendFile(__dirname + '/public/about.html');
+})
+
+app.get("/about", (req, res) => { 
+    console.log("pozvan je GET endpoint!")
+        res.sendFile(__dirname + '/public/about.html');
+})
+
+app.get("/users", (req, res) => { 
+    console.log("Pozvana je ruta /users !")
+        res.json(korisnici)
 })
 
 app.listen(PORT, (error) => {
